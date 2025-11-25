@@ -1,0 +1,40 @@
+1. instalamos typescript en el proyecto de node (te situas en el directorio del proyecto de nodejs):
+
+        npm install typescript --save-dev <---- en el paquete hay una herramienta: tsc
+                                                mediante esta herramienta traduciremos codigo typescript a codigo js puro
+
+                                                para ejecutar esta herramienta dentro del paquete typescript:
+
+                                                npm execute tsc ....
+                                                npx tsc ....
+
+                                            ej:  para ver la ayuda del comando:   npx tsc --help
+
+2. Inicializamos proyecto TYPESCRIPT dentro de node:
+
+        npx tsc --init <--------- crea en el raiz del directorio del proyecto un fichero "tsconfig.json"
+                                es un JSON con opciones de configuracion del compilador/lenguaje de typescript
+
+3. cada vez que instalas un paquete de node, debes instalar despues el paquete extra para los tipos en "typescript" del mismo
+ej:
+   instalamos los tipos typescript para nodejs: 
+   
+        npm install @types/node --save-dev
+
+    - instalamos express:
+                    npm install express --save
+                    npm install @types/express --save-dev
+
+    - instalamos mongoose:
+                    npm install mongoose --save
+                    npm install @types/mongoose --save-dev
+
+    - instalamos dotenv:
+                    npm install dotenv --save
+                    npm install @types/dotenv --save-dev
+
+    - instalamos bcrypt:
+                    npm install bcrypt --save
+                    npm install @types/bcrypt --save-dev
+
+                    
