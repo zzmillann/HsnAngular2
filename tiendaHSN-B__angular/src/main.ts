@@ -1,8 +1,10 @@
 import { bootstrapApplication } from '@angular/platform-browser';
 import { appConfig } from './app/app.config';
-import { Registro } from './app/componentes/zonaCliente/Registro/registro';
-import { Login } from './app/componentes/zonaCliente/Login/login';
-//import { App } from './app/app';
 
-bootstrapApplication(Login, appConfig)
+import { App } from './app/app';
+
+
+//en el componente raiz App esta definido nuestro layout comun con un header y footer y el router - outlet
+//para cargar los demas componentes en funcion de la ruta
+bootstrapApplication(App, appConfig)
   .catch((err) => console.error(err));
